@@ -1,1 +1,0 @@
-![](mhesse / MarsGroundWaterModel/images/banner.png)
